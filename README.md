@@ -25,6 +25,7 @@ A curated list of amazing tools, products, tutorials, applications, publications
 * [openfhe-rs](https://github.com/fairmath/openfhe-rs) - Rust interface by FairMath.
 * [openfhe-wasm](https://github.com/openfheorg/openfhe-wasm) - Official WebAssembly (NodeJS) port.
 * [openfhe-julia](https://github.com/hpsc-lab/openfhe-julia) - Julia interface led by Prof. Michael Schlottke-Lakemper, University of Augsburg.
+* [openfhe-java](https://github.com/a-mayur/openfhe-java) - Java interface by Mayur Agarkar.
 
 ## Documentation Resources
 
